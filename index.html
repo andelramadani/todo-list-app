@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Todo App - Tugas OOP + API + Docker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Simple Todo App</h1>
+      <p class="subtitle">Dari daftar tugas jadi tindakan satu per satu
+    </header>
+
+    <!-- Form Tambah Todo -->
+    <section class="card form-section">
+      <h2>Tambah Todo Baru</h2>
+      <form id="todoForm">
+        <div class="form-group">
+          <label for="title">Judul </label>
+          <input type="text" id="title" placeholder="Contoh: Kerjakan tugas pemrograman" required />
+        </div>
+        <div class="form-group">
+          <label for="description">Deskripsi</label>
+          <textarea id="description" rows="2" placeholder="Opsional..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="priority">Prioritas</label>
+          <select id="priority">
+            <option value="">Biasa (tanpa prioritas)</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary">+ Tambah Todo</button>
+      </form>
+      <div id="formMessage" class="message"></div>
+    </section>
+
+    <!-- Statistik -->
+    <section class="stats" id="stats">
+      <div class="stat-item">
+        <span class="stat-number" id="statTotal">0</span>
+        <span class="stat-label">Total</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statCompleted">0</span>
+        <span class="stat-label">Selesai</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statPending">0</span>
+        <span class="stat-label">Belum</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statHigh">0</span>
+        <span class="stat-label">High Priority</span>
+      </div>
+    </section>
+
+    <!-- Daftar Todo -->
+    <section class="card">
+      <div class="list-header">
+        <h2>Daftar Todo</h2>
+        <button id="refreshBtn" class="btn btn-secondary">🔄 Refresh</button>
+      </div>
+      <div id="todoList" class="todo-list">
+        <p class="loading">Memuat data...</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>Dibuat untuk tugas: Fundamental Pemrograman, API & Docker</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

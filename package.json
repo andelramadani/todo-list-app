@@ -1,0 +1,17 @@
+{
+  "name": "simple-todo-app",
+  "version": "1.0.0",
+  "description": "Simple Todo List App dengan OOP, REST API, Error Handling, dan Docker - Tugas Pemrograman",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "keywords": ["todo", "api", "oop", "docker", "express"],
+  "author": "Mahasiswa",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  }
+}
