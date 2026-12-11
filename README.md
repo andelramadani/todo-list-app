@@ -8,7 +8,7 @@ Simple Todo App - Tugas Fundamental Pemrograman, API &amp; Docker
 ## Tautan Project
 
 - **Repositori GitHub** : https://github.com/andelramadani/todo-list-app/tree/main 
-- **Video Tutorial**   : https://drive.google.com/file/d/12ObeQ3wTxQgqOuJ8GrbYqCJN1Acq-sh4/view?usp=drivesdk 
+- **Video Tutorial**   : https://drive.google.com/file/d/1eu_8g0oJEk5wubmgVtrAce3yBuTUAveL/view?usp=drivesdk
 
 ## Deskripsi
 
